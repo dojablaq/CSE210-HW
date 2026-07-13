@@ -2,7 +2,7 @@ using System;
 
 class Program
 {
-    static void Main(string[] args)
+      static void Main(string[] args)
     {
         Console.Write("What is your first name? ");
         string first = Console.ReadLine();
@@ -12,4 +12,4 @@ class Program
 
         Console.WriteLine($"Your name is {last}, {first} {last}");
     }
-}
+}    
